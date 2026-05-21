@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+<script>
+  const cozeWebSDK = new CozeWebSDK.WebChatClient({
+    config: {
+      bot_id: '7642242021864063010',
+    },
+    componentProps: {
+      title: 'Coze',
+    },
+    auth: {
+      type: 'token',
+      token: 'pat_8QijhiTwlnfRgr4FWiFTuqTuFf0876vwsySYuRBYMXQ3lLBz3bfWWgRuvByEexvw',
+      onRefreshToken: function () {
+        return 'pat_8QijhiTwlnfRgr4FWiFTuqTuFf0876vwsySYuRBYMXQ3lLBz3bfWWgRuvByEexvw'
+      }
+    },
+    ui: {
+      base: { icon: 'https://img.xintp.com/c2022/03/10/n1qiivo1kc5.jpg', layout: 'pc' },
+      header: { isNeedClose: false },
+      chatBot: { title: '宝宝' },
+      footer: { isShow: false },
+      asstBtn: { isNeed: false },
+      
+    }
+  });
+  cozeWebSDK.showChatBot()
+</script>
+</body>
+</html>
